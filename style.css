@@ -6,21 +6,29 @@
 
 body {
     min-height: 100vh;
+
     display: flex;
     justify-content: center;
     align-items: center;
+
     font-family: Arial, sans-serif;
+
     background: linear-gradient(135deg, #1e293b, #334155);
 }
 
 .container {
     width: 450px;
     padding: 40px 30px;
+
     text-align: center;
+
     background: rgba(255, 255, 255, 0.12);
     border: 1px solid rgba(255, 255, 255, 0.2);
+
     border-radius: 20px;
+
     backdrop-filter: blur(10px);
+
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
 }
 
@@ -33,8 +41,43 @@ h1 {
 p {
     color: #e5e7eb;
     font-size: 15px;
-    line-height: 1.5;
-    margin-bottom: 30px;
+    margin-bottom: 25px;
+}
+
+.mode {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+    margin-bottom: 25px;
+}
+
+.mode-btn {
+    width: 130px;
+    padding: 10px;
+
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+
+    background: transparent;
+    color: white;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+.mode-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.mode-btn.active {
+    background: white;
+    color: #1e293b;
+    border-color: white;
 }
 
 .buttons {
@@ -43,15 +86,19 @@ p {
     gap: 15px;
 }
 
-button {
+.buttons button {
     width: 120px;
     padding: 12px 20px;
+
     border: none;
     border-radius: 10px;
+
     color: white;
     font-size: 16px;
     font-weight: bold;
+
     cursor: pointer;
+
     transition: 0.25s ease;
 }
 
@@ -63,10 +110,10 @@ button {
     background-color: #ef4444;
 }
 
-button:hover {
+.buttons button:hover {
     transform: translateY(-3px);
 }
 
-button:active {
+.buttons button:active {
     transform: scale(0.95);
 }
